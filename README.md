@@ -7,15 +7,15 @@ I build with **Java** and **Python**, and I'm most interested in **network secur
 
 ### Featured project
 
-**[DNS Filtering Service with Threat Intelligence Feeds and AI/ML](https://github.com/manishkumarreddy1234-dot/DNS_Filtering_Project)** (Python, scikit-learn, FastAPI, SQLite)
+**[DNS Filtering Service with Threat Intelligence Feeds and AI/ML](https://github.com/manishkumarreddy-dev/DNS_Filtering_Project)** (Python, scikit-learn, FastAPI, SQLite)
 - UDP/TCP DNS proxy that blocks malicious and phishing domains
 - 5 live threat-intelligence feeds, plus detection for domain age, typosquatting, DNS beaconing and DGA domains (logistic regression)
 - Explainable Allow / Flag / Block verdicts on a FastAPI dashboard with session authentication
 - 1,000+ automated tests with pytest
 
 ### Other work
-- **[LeetCode](https://github.com/manishkumarreddy1234-dot/LeetCode)**: Java solutions to data structures and algorithms problems (150+ solved on [LeetCode](https://leetcode.com/ManishKumar28_/))
-- **[Portfolio](https://github.com/manishkumarreddy1234-dot/Portfolio)**: personal website in HTML, CSS and JavaScript
+- **[LeetCode](https://github.com/manishkumarreddy-dev/LeetCode)**: Java solutions to data structures and algorithms problems (150+ solved on [LeetCode](https://leetcode.com/ManishKumar28_/))
+- **[Portfolio](https://github.com/manishkumarreddy-dev/Portfolio)**: personal website in HTML, CSS and JavaScript
 
 ### Skills
 - **Languages:** Java, Python, SQL
